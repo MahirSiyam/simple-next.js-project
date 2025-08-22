@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Product 1",
+    "description": "A high-quality product with amazing features.",
+    "price": 29.99
+  },
+  {
+    "id": 2,
+    "name": "Product 2",
+    "description": "An innovative solution for your needs.",
+    "price": 49.99
+  },
+  {
+    "id": 3,
+    "name": "Product 3",
+    "description": "Reliable and durable product for everyday use.",
+    "price": 19.99
+  },
+  {
+    "id": 4,
+    "name": "abc",
+    "description": "havj hfoesaih edfje",
+    "price": 150
+  }
+]
